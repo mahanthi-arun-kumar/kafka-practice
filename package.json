@@ -1,16 +1,23 @@
 {
-    "name": "ccloud-nodejs-client",
-    "version": "1.0.0",
-    "description": "A Node.js application that subscribes to a topic on a Confluent Cloud Kafka cluster, sends a sample message, and consumes it.",
-    "main": "index.js",
-    "scripts": {
-        "start": "node index.js"
-    },
-    "engines": {
-        "node": ">=18.0.0 <23.0.0"
-    },
-    "dependencies": {
-        "@confluentinc/kafka-javascript": "^1.0.0",
-        "xlsx": "^0.18.5"
-    }
+  "name": "ccloud-nodejs-client",
+  "version": "1.0.0",
+  "description": "A Node.js application that subscribes to a topic on a Confluent Cloud Kafka cluster, sends a sample message, and consumes it.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "pipeline": "node index.js",
+    "consume-topics": "node topic-consumer.js",
+    "consume-with-schema": "node topic-consumer.js --with-schema",
+    "test-schema": "node schema-registry.js"
+  },
+  "engines": {
+    "node": ">=18.0.0 <23.0.0"
+  },
+  "dependencies": {
+    "@confluentinc/kafka-javascript": "^1.0.0",
+    "ajv": "^8.12.0",
+    "ajv-formats": "^2.1.1",
+    "axios": "^1.6.0",
+    "xlsx": "^0.18.5"
+  }
 }
